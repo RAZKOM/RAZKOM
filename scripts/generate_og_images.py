@@ -52,7 +52,7 @@ CARDS = [
         filename="home.png",
         name="RAZKOM",
         tagline="Small tools. Native binaries. One thing well.",
-        chips=[("authforge", AF), ("9 apps", INK_2), ("6 sdks", INK_2), ("g2-kit", INK_2), ("never subscriptions", RED)],
+        chips=[("authforge", AF), ("11 apps", INK_2), ("6 sdks", INK_2), ("g2-kit", INK_2), ("never subscriptions", RED)],
     ),
     Card(
         filename="tapt.png",
@@ -91,6 +91,15 @@ CARDS = [
         chips=[("free", INK_2), ("windows", INK_2), ("rust", INK_2), ("mit", INK_2)],
     ),
     Card(
+        filename="agentdeck.png",
+        name="Agent Deck",
+        path="agentdeck",
+        accent="#ffb020",
+        logo="assets/brands/agentdeck.png",
+        tagline="A Stream Deck key for every coding agent you have running. It flashes when one needs you.",
+        chips=[("free", INK_2), ("stream deck", INK_2), ("javascript", INK_2), ("mit", INK_2)],
+    ),
+    Card(
         filename="blindspot.png",
         name="BlindSpot",
         path="blindspot",
@@ -125,6 +134,15 @@ CARDS = [
         logo="assets/brands/tape.png",
         tagline="Pin timestamped notes to a waveform and share the review as a link. Audio stays on your device.",
         chips=[("free", INK_2), ("web", INK_2), ("mit", INK_2)],
+    ),
+    Card(
+        filename="mapmaker.png",
+        name="MapMaker",
+        path="mapmaker",
+        accent="#f0b27a",
+        logo="assets/brands/mapmaker.png",
+        tagline="Type a place, get a print-ready hiking map: contours, trails, water, UTM grid and declination.",
+        chips=[("free", INK_2), ("web", INK_2), ("python", INK_2), ("mit", INK_2)],
     ),
     Card(
         filename="wordlens.png",

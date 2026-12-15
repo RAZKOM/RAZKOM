@@ -11,11 +11,13 @@
     hem: '/hem/',
     mdown: '/mdown/',
     beacontap: '/beacontap/',
+    agentdeck: '/agentdeck/',
     authforge: AUTHFORGE_URL,
     blindspot: '/blindspot/',
     filelens: '/filelens/',
     jsdecloak: '/jsdecloak/',
     tape: '/tape/',
+    mapmaker: '/mapmaker/',
     wordlens: '/wordlens/',
   };
   var APP_NAMES = Object.keys(APPS);
